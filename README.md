@@ -159,3 +159,9 @@ MIT License - See [LICENSE](LICENSE) for details.
 ## Credits
 
 Design inspired by [BlurAutoClicker](https://github.com/riven314/BlurAutoClicker)
+
+---
+
+## Hinweis zur KI-Unterstützung
+
+Bei der Entwicklung dieses Projekts wurden teilweise oder vollständig KI-gestützte Tools und Technologien eingesetzt.
